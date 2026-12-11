@@ -29,6 +29,10 @@ $font-color: $theme-lightblue;
     border-width: 5px;
 }
 
+.navbar {
+    background-color: $theme-turqoise;
+}
+
 .navbar * {
     background-color: $theme-turqoise;
     color: $theme-lightblue;
