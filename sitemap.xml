@@ -1,23 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://kaitakeranges.github.io/index.html</loc>
-    <lastmod>2026-12-19T21:38:26.175Z</lastmod>
-  </url>
-  <url>
     <loc>https://kaitakeranges.github.io/about.html</loc>
-    <lastmod>2026-12-19T21:38:26.167Z</lastmod>
-  </url>
-  <url>
-    <loc>https://kaitakeranges.github.io/trapsummary.html</loc>
-    <lastmod>2026-12-19T21:38:26.176Z</lastmod>
+    <lastmod>2026-12-20T21:53:39.206Z</lastmod>
   </url>
   <url>
     <loc>https://kaitakeranges.github.io/traplinestatus.html</loc>
-    <lastmod>2026-12-19T21:38:26.176Z</lastmod>
+    <lastmod>2026-12-20T21:53:39.213Z</lastmod>
+  </url>
+  <url>
+    <loc>https://kaitakeranges.github.io/index.html</loc>
+    <lastmod>2026-12-20T21:53:39.212Z</lastmod>
+  </url>
+  <url>
+    <loc>https://kaitakeranges.github.io/trapsummary.html</loc>
+    <lastmod>2026-12-20T21:53:39.213Z</lastmod>
   </url>
   <url>
     <loc>https://kaitakeranges.github.io/catchsummary.html</loc>
-    <lastmod>2026-12-19T21:38:26.167Z</lastmod>
+    <lastmod>2026-12-20T21:53:39.206Z</lastmod>
   </url>
 </urlset>
